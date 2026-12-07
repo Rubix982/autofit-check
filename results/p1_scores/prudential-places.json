@@ -1,0 +1,35 @@
+{
+ "key": "prudential",
+ "slug": "prudential-life-insurance-assessment",
+ "metric": "qwk",
+ "higher_is_better": true,
+ "teams": 2610,
+ "first_place_score": 0.6793895036454162,
+ "submissions": [
+  {
+   "description": "plain TabPFN-4, the client's default settings (autofit-check: no agent)",
+   "private": 0.64623,
+   "place": 1360
+  },
+  {
+   "description": "TabPFN-4 + the note's trick (autofit-check: no agent)",
+   "private": 0.68075,
+   "place": 1
+  },
+  {
+   "description": "plain TabPFN-4 (autofit-check: Autofit's baseline model, no agent)",
+   "private": 0.64623,
+   "place": 1360
+  }
+ ],
+ "chart_places": {
+  "plain": {
+   "place": 202,
+   "score_at_place": 0.6713334319776452
+  },
+  "autofit": {
+   "place": 1,
+   "score_at_place": 0.6793895036454162
+  }
+ }
+}

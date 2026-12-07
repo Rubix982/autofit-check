@@ -1,0 +1,29 @@
+[
+ {
+  "ref": "59500085",
+  "fileName": "prudential-default.csv",
+  "date": "2026-12-07 15:53:10.977000",
+  "description": "plain TabPFN-4, the client's default settings (autofit-check: no agent)",
+  "status": "SubmissionStatus.COMPLETE",
+  "publicScore": "0.64340",
+  "privateScore": "0.64623"
+ },
+ {
+  "ref": "59499325",
+  "fileName": "prudential-trick.csv",
+  "date": "2026-12-07 15:32:53.893000",
+  "description": "TabPFN-4 + the note's trick (autofit-check: no agent)",
+  "status": "SubmissionStatus.COMPLETE",
+  "publicScore": "0.67717",
+  "privateScore": "0.68075"
+ },
+ {
+  "ref": "59499322",
+  "fileName": "prudential-plain.csv",
+  "date": "2026-12-07 15:32:48.923000",
+  "description": "plain TabPFN-4 (autofit-check: Autofit's baseline model, no agent)",
+  "status": "SubmissionStatus.COMPLETE",
+  "publicScore": "0.64340",
+  "privateScore": "0.64623"
+ }
+]

@@ -1,0 +1,276 @@
+{
+ "single_table": 13,
+ "autofit_better": 10,
+ "p_at_least_that_many_if_a_coin_flip": 0.0461,
+ "plain_first": 8,
+ "by_note": {
+  "winners": {
+   "competitions": [
+    "allstate",
+    "bnp-paribas",
+    "porto-seguro",
+    "prudential",
+    "santander-transaction"
+   ],
+   "better": 5,
+   "climbed": [
+    "bnp-paribas #46 -> #1",
+    "prudential #202 -> #1",
+    "santander-transaction #82 -> #54"
+   ]
+  },
+  "data": {
+   "competitions": [
+    "amazon-access",
+    "dont-get-kicked",
+    "give-me-some-credit",
+    "mercedes",
+    "santander-satisfaction"
+   ],
+   "better": 2,
+   "climbed": [
+    "amazon-access #74 -> #5"
+   ]
+  },
+  "task": {
+   "competitions": [
+    "bioresponse",
+    "homesite",
+    "otto"
+   ],
+   "better": 3,
+   "climbed": []
+  }
+ },
+ "notes": [
+  {
+   "key": "allstate",
+   "title": "Allstate Claims Severity",
+   "words": 114,
+   "sections": [
+    "Task",
+    "Data quirk",
+    "Trick"
+   ],
+   "label": "winners",
+   "evidence": "The top teams trained on a transformed target",
+   "plain_place": 1,
+   "autofit_place": 1,
+   "autofit_vs_plain": "better"
+  },
+  {
+   "key": "amazon-access",
+   "title": "Amazon.com - Employee Access Challenge",
+   "words": 60,
+   "sections": [
+    "Task",
+    "Data quirk"
+   ],
+   "label": "data",
+   "evidence": "every column is a categorical ID",
+   "plain_place": 74,
+   "autofit_place": 5,
+   "autofit_vs_plain": "better"
+  },
+  {
+   "key": "bioresponse",
+   "title": "Predicting a Biological Response",
+   "words": 46,
+   "sections": [
+    "Task"
+   ],
+   "label": "task",
+   "evidence": null,
+   "plain_place": 1,
+   "autofit_place": 1,
+   "autofit_vs_plain": "better"
+  },
+  {
+   "key": "bnp-paribas",
+   "title": "BNP Paribas Cardif Claims Management",
+   "words": 97,
+   "sections": [
+    "Task",
+    "Magic feature"
+   ],
+   "label": "winners",
+   "evidence": "**Magic feature:**",
+   "plain_place": 46,
+   "autofit_place": 1,
+   "autofit_vs_plain": "better"
+  },
+  {
+   "key": "dont-get-kicked",
+   "title": "Don't Get Kicked!",
+   "words": 86,
+   "sections": [
+    "Task",
+    "Data quirk"
+   ],
+   "label": "data",
+   "evidence": "the train/test split is not random",
+   "plain_place": 1,
+   "autofit_place": 1,
+   "autofit_vs_plain": "better"
+  },
+  {
+   "key": "give-me-some-credit",
+   "title": "Give Me Some Credit",
+   "words": 83,
+   "sections": [
+    "Task",
+    "Data quirk"
+   ],
+   "label": "data",
+   "evidence": "some rows hold the codes 96 or 98",
+   "plain_place": 1,
+   "autofit_place": 1,
+   "autofit_vs_plain": "lower"
+  },
+  {
+   "key": "home-depot",
+   "title": "Home Depot Product Search Relevance",
+   "words": 123,
+   "sections": [
+    "Task",
+    "Tables",
+    "Data quirk"
+   ],
+   "label": "winners",
+   "evidence": "The strongest features are how many words of the search term appear",
+   "plain_place": null,
+   "autofit_place": 15,
+   "autofit_vs_plain": null
+  },
+  {
+   "key": "homesite",
+   "title": "Homesite Quote Conversion",
+   "words": 38,
+   "sections": [
+    "Task"
+   ],
+   "label": "task",
+   "evidence": null,
+   "plain_place": 1,
+   "autofit_place": 1,
+   "autofit_vs_plain": "better"
+  },
+  {
+   "key": "mercedes",
+   "title": "Mercedes-Benz Greener Manufacturing",
+   "words": 55,
+   "sections": [
+    "Task",
+    "Data quirk"
+   ],
+   "label": "data",
+   "evidence": "`ID` is sequential, likely in time order, and carries signal",
+   "plain_place": 1,
+   "autofit_place": 1,
+   "autofit_vs_plain": "lower"
+  },
+  {
+   "key": "otto",
+   "title": "Otto Group Product Classification Challenge",
+   "words": 47,
+   "sections": [
+    "Task"
+   ],
+   "label": "task",
+   "evidence": null,
+   "plain_place": 1,
+   "autofit_place": 1,
+   "autofit_vs_plain": "better"
+  },
+  {
+   "key": "porto-seguro",
+   "title": "Porto Seguro's Safe Driver Prediction",
+   "words": 66,
+   "sections": [
+    "Task",
+    "Data quirk"
+   ],
+   "label": "winners",
+   "evidence": "most top teams dropped all of them",
+   "plain_place": 2,
+   "autofit_place": 2,
+   "autofit_vs_plain": "better"
+  },
+  {
+   "key": "prudential",
+   "title": "Prudential Life Insurance Assessment",
+   "words": 138,
+   "sections": [
+    "Task",
+    "Trick",
+    "Data quirk"
+   ],
+   "label": "winners",
+   "evidence": "Every top solution did this.",
+   "plain_place": 202,
+   "autofit_place": 1,
+   "autofit_vs_plain": "better"
+  },
+  {
+   "key": "recruit-restaurant",
+   "title": "Recruit Restaurant Visitor Forecasting",
+   "words": 167,
+   "sections": [
+    "Task",
+    "Tables",
+    "Time",
+    "Data quirk"
+   ],
+   "label": "winners",
+   "evidence": "Each restaurant's typical visitors per day of week is the strongest feature.",
+   "plain_place": null,
+   "autofit_place": 1,
+   "autofit_vs_plain": null
+  },
+  {
+   "key": "rossmann",
+   "title": "Rossmann Store Sales",
+   "words": 149,
+   "sections": [
+    "Task",
+    "Tables",
+    "Time",
+    "Data quirk"
+   ],
+   "label": "winners",
+   "evidence": "common practice is to train on days with sales and on the log of `Sales`",
+   "plain_place": null,
+   "autofit_place": 96,
+   "autofit_vs_plain": null
+  },
+  {
+   "key": "santander-satisfaction",
+   "title": "Santander Customer Satisfaction",
+   "words": 55,
+   "sections": [
+    "Task",
+    "Data quirk"
+   ],
+   "label": "data",
+   "evidence": "`var38` holds one placeholder value",
+   "plain_place": 1,
+   "autofit_place": 1,
+   "autofit_vs_plain": "lower"
+  },
+  {
+   "key": "santander-transaction",
+   "title": "Santander Customer Transaction Prediction",
+   "words": 113,
+   "sections": [
+    "Task",
+    "Magic feature",
+    "Data quirk"
+   ],
+   "label": "winners",
+   "evidence": "**Magic feature:**",
+   "plain_place": 82,
+   "autofit_place": 54,
+   "autofit_vs_plain": "better"
+  }
+ ]
+}

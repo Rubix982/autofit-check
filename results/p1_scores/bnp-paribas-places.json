@@ -1,0 +1,30 @@
+{
+ "key": "bnp-paribas",
+ "slug": "bnp-paribas-cardif-claims-management",
+ "metric": "log_loss",
+ "higher_is_better": false,
+ "teams": 2920,
+ "first_place_score": 0.42037407875439253,
+ "submissions": [
+  {
+   "description": "TabPFN-4 + the note's trick (autofit-check: no agent)",
+   "private": 0.444,
+   "place": 94
+  },
+  {
+   "description": "plain TabPFN-4 (autofit-check: Autofit's baseline model, no agent)",
+   "private": 0.44995,
+   "place": 598
+  }
+ ],
+ "chart_places": {
+  "plain": {
+   "place": 46,
+   "score_at_place": 0.4399011043960291
+  },
+  "autofit": {
+   "place": 1,
+   "score_at_place": 0.42037407875439253
+  }
+ }
+}

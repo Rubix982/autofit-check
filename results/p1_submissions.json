@@ -1,0 +1,72 @@
+[
+ {
+  "key": "prudential",
+  "variant": "plain",
+  "slug": "prudential-life-insurance-assessment",
+  "file": "data/subs/prudential-plain.csv",
+  "description": "plain TabPFN-4 (autofit-check: Autofit's baseline model, no agent)",
+  "sent_utc": "2026-12-07T15:32:48Z",
+  "cli": "Submission ref: 59499322\n99 submissions remaining today.\nSuccessfully submitted to Prudential Life Insurance Assessment",
+  "ok": true
+ },
+ {
+  "key": "prudential",
+  "variant": "trick",
+  "slug": "prudential-life-insurance-assessment",
+  "file": "data/subs/prudential-trick.csv",
+  "description": "TabPFN-4 + the note's trick (autofit-check: no agent)",
+  "sent_utc": "2026-12-07T15:32:53Z",
+  "cli": "Submission ref: 59499325\n98 submissions remaining today.\nSuccessfully submitted to Prudential Life Insurance Assessment",
+  "ok": true
+ },
+ {
+  "key": "bnp-paribas",
+  "variant": "plain",
+  "slug": "bnp-paribas-cardif-claims-management",
+  "file": "data/subs/bnp-paribas-plain.csv",
+  "description": "plain TabPFN-4 (autofit-check: Autofit's baseline model, no agent)",
+  "sent_utc": "2026-12-07T15:41:45Z",
+  "cli": "Submission ref: 59499628\n99 submissions remaining today.\nSuccessfully submitted to BNP Paribas Cardif Claims Management",
+  "ok": true
+ },
+ {
+  "key": "bnp-paribas",
+  "variant": "trick",
+  "slug": "bnp-paribas-cardif-claims-management",
+  "file": "data/subs/bnp-paribas-trick.csv",
+  "description": "TabPFN-4 + the note's trick (autofit-check: no agent)",
+  "sent_utc": "2026-12-07T15:41:53Z",
+  "cli": "Submission ref: 59499632\n98 submissions remaining today.\nSuccessfully submitted to BNP Paribas Cardif Claims Management",
+  "ok": true
+ },
+ {
+  "key": "santander-transaction",
+  "variant": "plain",
+  "slug": "santander-customer-transaction-prediction",
+  "file": "data/subs/santander-transaction-plain.csv",
+  "description": "plain TabPFN-4 (autofit-check: Autofit's baseline model, no agent)",
+  "sent_utc": "2026-12-07T15:44:43Z",
+  "cli": "Submission ref: 59499730\n99 submissions remaining today.\nSuccessfully submitted to Santander Customer Transaction Prediction",
+  "ok": true
+ },
+ {
+  "key": "santander-transaction",
+  "variant": "trick",
+  "slug": "santander-customer-transaction-prediction",
+  "file": "data/subs/santander-transaction-trick.csv",
+  "description": "TabPFN-4 + the note's trick (autofit-check: no agent)",
+  "sent_utc": "2026-12-07T15:44:49Z",
+  "cli": "Submission ref: 59499736\n98 submissions remaining today.\nSuccessfully submitted to Santander Customer Transaction Prediction",
+  "ok": true
+ },
+ {
+  "key": "prudential",
+  "variant": "default",
+  "slug": "prudential-life-insurance-assessment",
+  "file": "data/subs/prudential-default.csv",
+  "description": "plain TabPFN-4, the client's default settings (autofit-check: no agent)",
+  "sent_utc": "2026-12-07T15:53:10Z",
+  "cli": "Submission ref: 59500085\n97 submissions remaining today.\nSuccessfully submitted to Prudential Life Insurance Assessment",
+  "ok": true
+ }
+]

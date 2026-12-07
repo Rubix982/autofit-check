@@ -1,0 +1,19 @@
+{
+ "key": "prudential-holdout",
+ "dry": false,
+ "fits": [
+  {
+   "what": "held-out fold, predictions kept",
+   "fit_rows": 47522,
+   "pred_rows": 11859,
+   "columns": 126,
+   "quoted": 21970,
+   "used_before": 1319724,
+   "seconds": 7.5,
+   "used_after": 1341694,
+   "charged": 21970
+  }
+ ],
+ "quoted_total": 21970,
+ "charged_total": 21970
+}

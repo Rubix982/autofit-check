@@ -1,0 +1,59 @@
+{
+ "key": "bnp-paribas",
+ "dry": false,
+ "fits": [
+  {
+   "what": "plain",
+   "fit_rows": 114321,
+   "pred_rows": 114393,
+   "columns": 131,
+   "quoted": 145938,
+   "used_before": 52490,
+   "seconds": 95.5,
+   "used_after": 198428,
+   "charged": 145938
+  },
+  {
+   "what": "with the contract features",
+   "fit_rows": 114321,
+   "pred_rows": 114393,
+   "columns": 134,
+   "quoted": 146827,
+   "used_before": 198428,
+   "seconds": 92.9,
+   "used_after": 345255,
+   "charged": 146827
+  }
+ ],
+ "quoted_total": 292765,
+ "charged_total": 292765,
+ "rounding_decimals": 4,
+ "agreement_by_rounding": {
+  "6": {
+   "train_rows_with_a_known_previous_target": 812,
+   "agreement": 0.9889
+  },
+  "5": {
+   "train_rows_with_a_known_previous_target": 2197,
+   "agreement": 0.9868
+  },
+  "4": {
+   "train_rows_with_a_known_previous_target": 2463,
+   "agreement": 0.9712
+  },
+  "3": {
+   "train_rows_with_a_known_previous_target": 2993,
+   "agreement": 0.9235
+  },
+  "2": {
+   "train_rows_with_a_known_previous_target": 6127,
+   "agreement": 0.7816
+  },
+  "1": {
+   "train_rows_with_a_known_previous_target": 16530,
+   "agreement": 0.7104
+  }
+ },
+ "rows_in_a_contract": 227557,
+ "test_rows_with_a_neighbour_target": 4812
+}

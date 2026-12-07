@@ -1,0 +1,80 @@
+{
+ "display_name": "Philipp Singer",
+ "username": "philippsinger",
+ "users": [
+  {
+   "Id": "37166",
+   "UserName": "philippsinger",
+   "DisplayName": "Psi",
+   "RegisterDate": "03/29/2012",
+   "PerformanceTier": "4",
+   "matched_by": [
+    "username"
+   ]
+  }
+ ],
+ "achievements": [
+  {
+   "Id": "4413520",
+   "UserId": "37166",
+   "AchievementType": "Competitions",
+   "Tier": "4",
+   "TierAchievementDate": "06/17/2020",
+   "Points": "38292",
+   "CurrentRanking": "73",
+   "HighestRanking": "1",
+   "TotalGold": "38",
+   "TotalSilver": "13",
+   "TotalBronze": "0"
+  },
+  {
+   "Id": "4992664",
+   "UserId": "37166",
+   "AchievementType": "Scripts",
+   "Tier": "3",
+   "TierAchievementDate": "10/29/2024",
+   "Points": "163",
+   "CurrentRanking": "346",
+   "HighestRanking": "254",
+   "TotalGold": "4",
+   "TotalSilver": "9",
+   "TotalBronze": "19"
+  },
+  {
+   "Id": "5571324",
+   "UserId": "37166",
+   "AchievementType": "Discussion",
+   "Tier": "4",
+   "TierAchievementDate": "01/23/2020",
+   "Points": "840",
+   "CurrentRanking": "34",
+   "HighestRanking": "4",
+   "TotalGold": "181",
+   "TotalSilver": "260",
+   "TotalBronze": "1272"
+  },
+  {
+   "Id": "138420255",
+   "UserId": "37166",
+   "AchievementType": "Datasets",
+   "Tier": "1",
+   "TierAchievementDate": "07/07/2025",
+   "Points": "1",
+   "CurrentRanking": "1858",
+   "HighestRanking": "928",
+   "TotalGold": "0",
+   "TotalSilver": "1",
+   "TotalBronze": "1"
+  }
+ ],
+ "meta_kaggle_files": {
+  "Users.csv": 1796577167.0,
+  "UserAchievements.csv": 1796577252.0
+ },
+ "outside_source": {
+  "what": "H2O.ai Data Scientist #1 In Kaggle Rankings",
+  "date": "2021-02-26",
+  "url": "https://salestechstar.com/?p=119439",
+  "words": "H2O.ai is proud to announce that employee Philipp Singer has won his place as the #1 Kaggle Grandmaster in the world."
+ }
+}

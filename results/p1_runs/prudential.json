@@ -1,0 +1,49 @@
+{
+ "key": "prudential",
+ "dry": false,
+ "fits": [
+  {
+   "what": "held-out fold (cut points)",
+   "fit_rows": 47522,
+   "pred_rows": 11859,
+   "columns": 126,
+   "quoted": 21970,
+   "used_before": 0,
+   "seconds": 12.4,
+   "used_after": 21970,
+   "charged": 21970
+  },
+  {
+   "what": "full training set",
+   "fit_rows": 59381,
+   "pred_rows": 19765,
+   "columns": 126,
+   "quoted": 30520,
+   "used_before": 21970,
+   "seconds": 13.4,
+   "used_after": 52490,
+   "charged": 30520
+  }
+ ],
+ "quoted_total": 52490,
+ "charged_total": 52490,
+ "cut_points": [
+  2.9390344227323313,
+  3.6551959373092555,
+  4.380032476836483,
+  4.859755743819511,
+  5.674087399310009,
+  6.236430534452804,
+  6.859227800093717
+ ],
+ "halfway_points": [
+  1.5,
+  2.5,
+  3.5,
+  4.5,
+  5.5,
+  6.5,
+  7.5
+ ],
+ "test_grades_changed_by_cut_points": 10682
+}

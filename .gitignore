@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+runs/
+# files that belong to others: fetched by scripts/fetch_sources.sh, fingerprinted in sources/raw/SHA256SUMS
+sources/autofit/
+sources/raw/*.html
+sources/raw/*.txt
+!sources/raw/fetched_at.txt
+sources/raw/images/
+page/img/prior-labs-kaggle-chart.png
+# download logs and the look previews
+results/*.log
+page/previews.html

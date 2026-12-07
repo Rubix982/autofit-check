@@ -1,0 +1,32 @@
+{
+ "key": "santander-transaction",
+ "dry": false,
+ "fits": [
+  {
+   "what": "plain",
+   "fit_rows": 200000,
+   "pred_rows": 200000,
+   "columns": 200,
+   "quoted": 420135,
+   "used_before": 345255,
+   "seconds": 169.1,
+   "used_after": 765390,
+   "charged": 420135
+  },
+  {
+   "what": "with value counts",
+   "fit_rows": 200000,
+   "pred_rows": 200000,
+   "columns": 400,
+   "quoted": 523814,
+   "used_before": 765390,
+   "seconds": 195.1,
+   "used_after": 1289204,
+   "charged": 523814
+  }
+ ],
+ "quoted_total": 943949,
+ "charged_total": 943949,
+ "real_test_rows": 100000,
+ "synthetic_test_rows": 100000
+}

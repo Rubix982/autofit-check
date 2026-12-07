@@ -1,0 +1,20 @@
+[
+ {
+  "ref": "59499632",
+  "fileName": "bnp-paribas-trick.csv",
+  "date": "2026-12-07 15:41:54.317000",
+  "description": "TabPFN-4 + the note's trick (autofit-check: no agent)",
+  "status": "SubmissionStatus.COMPLETE",
+  "publicScore": "0.44685",
+  "privateScore": "0.44400"
+ },
+ {
+  "ref": "59499628",
+  "fileName": "bnp-paribas-plain.csv",
+  "date": "2026-12-07 15:41:45.927000",
+  "description": "plain TabPFN-4 (autofit-check: Autofit's baseline model, no agent)",
+  "status": "SubmissionStatus.COMPLETE",
+  "publicScore": "0.45215",
+  "privateScore": "0.44995"
+ }
+]
